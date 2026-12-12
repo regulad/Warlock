@@ -202,6 +202,12 @@ run rustfmt, Clippy, cargo-deny, clang-format and the API contracts' lint.
 - [`docs/`](docs/README.md): the research behind it, from captures of Apple
   devices on the air to the Windows bring-up.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## Licence
 
 Warlock is free software:
